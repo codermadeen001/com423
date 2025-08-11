@@ -1,0 +1,15 @@
+
+
+Runnining procedure
+
+1. Install python version
+2. Open the project in VSC
+3. open the VSC CMD/terminal 
+4. Create a virtual environment by typing "python -m venv venv"
+5. Enter virtual envirronment folder by typing "cd venv"
+6. install dependamcies of the project from requirements.txt file
+    by typing "pip install -r requirements.txt"
+7. Activate the virtual environment by typing "Scripts/Activate"
+8. Leave the venv folder to backend folder by typing "cd .."
+9. On backend root directory start te server by typing "python manage.py runserver"
+   then visit "http://localhost:8000/" on the browser to view the UI 
